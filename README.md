@@ -1,1 +1,3 @@
-# Dropshiping-AI
+streamlit
+groq
+duckduckgo-search
